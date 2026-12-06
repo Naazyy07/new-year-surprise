@@ -1,0 +1,286 @@
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(
+        circle at top,
+        #25213b,
+        #090914 65%,
+        #000000
+    );
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* FIREWORKS */
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+/* PAGES */
+
+.page {
+    display: none;
+    width: 100%;
+    max-width: 700px;
+    padding: 35px 20px;
+    animation: appear 0.7s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADINGS */
+
+.small-title {
+    color: #e8c77b;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #f5d98b;
+    font-size: clamp(28px, 6vw, 45px);
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px #d4af37;
+    margin: 15px 0;
+}
+
+h2 {
+    color: #f5d98b;
+    font-size: clamp(20px, 4vw, 28px);
+    line-height: 1.6;
+    margin: 20px auto;
+}
+
+.year {
+    font-size: clamp(65px, 12vw, 90px);
+    color: white;
+    text-shadow: 0 0 25px gold;
+}
+
+p {
+    color: #ddd7e8;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+/* COUNTDOWN */
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.countdown div {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #d4af37;
+    border-radius: 14px;
+    padding: 15px 12px;
+    width: 90px;
+}
+
+.countdown span {
+    display: block;
+    color: #f5d98b;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.countdown small {
+    color: white;
+    display: block;
+    margin-top: 8px;
+}
+
+/* BUTTONS */
+
+button {
+    background: linear-gradient(
+        135deg,
+        #f5d98b,
+        #b8860b
+    );
+
+    color: #171019;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 12px;
+    transition: 0.25s;
+    position: relative;
+    z-index: 10;
+    touch-action: manipulation;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 25px gold;
+}
+
+/* YES AND NO BUTTON AREA */
+
+.button-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 35px auto;
+    min-height: 65px;
+    position: relative;
+}
+
+/* MOVING NO BUTTON */
+
+.no-btn {
+    background: #e8e3e3;
+    color: #222;
+    z-index: 20;
+    touch-action: manipulation;
+}
+
+/* HINT */
+
+.hint {
+    color: #e8c77b;
+    font-size: 14px;
+}
+
+/* SECRET LETTER */
+
+.letter {
+    background: rgba(245, 217, 139, 0.09);
+    border: 1px solid #d4af37;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 550px;
+}
+
+.letter p {
+    color: #fff4d1;
+    margin: 15px 0;
+}
+
+.letter h2 {
+    font-size: 22px;
+}
+
+/* FINAL MESSAGE */
+
+#finalMessage {
+    color: #f5d98b;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px 10px;
+        min-height: 100svh;
+    }
+
+    .page {
+        padding: 25px 12px;
+    }
+
+    .small-title {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .countdown div {
+        width: 72px;
+        padding: 12px 5px;
+    }
+
+    .countdown span {
+        font-size: 23px;
+    }
+
+    button {
+        padding: 14px 19px;
+        font-size: 14px;
+        margin: 8px 4px;
+    }
+
+    .button-area {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .letter {
+        padding: 18px;
+    }
+}
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+#countdownMessage {
+    color: #f5d98b;
+    margin-top: 20px;
+    font-size: 15px;
+}

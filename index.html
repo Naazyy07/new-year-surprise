@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Friendship Surprise 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <main class="container">
+
+        <!-- PAGE 1: WELCOME -->
+        <section class="page active" id="page1">
+
+            <p class="small-title">✨ A NEW BEGINNING ✨</p>
+
+            <h1>HAPPY NEW YEAR</h1>
+            <h2 class="year">2027</h2>
+
+            <p>A little surprise made just for you!</p>
+
+            <div class="countdown">
+                <div><span id="days">00</span><small>Days</small></div>
+                <div><span id="hours">00</span><small>Hours</small></div>
+                <div><span id="minutes">00</span><small>Minutes</small></div>
+                <div><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+
+           <button id="startButton" onclick="goToPage(2)" disabled>
+    Unlocks at Midnight 🔒
+</button>
+
+<p id="countdownMessage" class="hint">
+    Your surprise is waiting... ❤️
+</p>
+        </section>
+
+
+        <!-- PAGE 2: BEST FRIEND QUESTION -->
+        <section class="page" id="page2">
+
+            <p class="small-title">A LITTLE QUESTION ❤️</p>
+
+            <h1>Hey Bestie!</h1>
+
+            <h2>Will you accept me as your best friend forever?</h2>
+
+            <div class="button-area">
+                <button onclick="bestFriendYes()">
+                    YES ❤️
+                </button>
+
+                <button class="no-btn" id="no1">
+                    NO 🙈
+                </button>
+            </div>
+
+            <p class="hint">Choose carefully! 😂</p>
+
+        </section>
+
+
+        <!-- PAGE 3: FIRST SURPRISE -->
+        <section class="page" id="page3">
+
+            <p class="small-title">YOU SAID YES!</p>
+
+            <h1>YAYYYYY! ❤️</h1>
+
+            <h2>You are officially stuck with me forever!😂</h2>
+
+            <p>
+                May our friendship become stronger
+                with every passing year.
+                may allah grant us together in jannah
+            </p>
+
+            <p>
+                Thank you for being a beautiful
+                part of my life.💗
+                
+            </p>
+
+            <button onclick="goToPage(4)">
+                Continue the Surprise 🎁
+            </button>
+
+        </section>
+
+
+        <!-- PAGE 4: CONTINUE QUESTION -->
+        <section class="page" id="page4">
+
+            <p class="small-title">WAIT A MINUTE! 😂</p>
+
+            <h1>One More Question!</h1>
+
+            <h2>Will you continue this surprise? 👀</h2>
+
+            <div class="button-area">
+                <button onclick="goToPage(5)">
+                    YES ❤️
+                </button>
+
+                <button class="no-btn" id="no2">
+                    NO 🙈
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 5: CHOCOLATE QUESTION -->
+        <section class="page" id="page5">
+
+            <p class="small-title">IMPORTANT QUESTION 🍫</p>
+
+            <h1>CHOCOLATE TIME!</h1>
+
+            <h2>Will you give me chocolate? 😋</h2>
+
+            <div class="button-area">
+                <button onclick="chocolateYes()">
+                    YES 🍫
+                </button>
+
+                <button class="no-btn" id="no3">
+                    NO 😂
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 6: SECRET MESSAGE -->
+        <section class="page" id="page6">
+
+            <p class="small-title">A SECRET MESSAGE 💌</p>
+
+            <h1>Dear Bestie ❤️</h1>
+
+            <div class="letter">
+                <p>
+                    I don't know what this new year
+                    has planned for us.
+                </p>
+
+                <p>
+                    But I hope we continue making
+                    beautiful memories together.
+                </p>
+
+                <p>
+                    Thank you for your friendship,
+                    your laughter and all the little
+                    moments that make life special.
+                </p>
+
+                <p>
+                    No matter how many years pass,
+                    I hope our friendship stays the same.
+                </p>
+
+                <h2>Happy New Year 2027! 🥳</h2>
+            </div>
+
+            <button onclick="goToPage(7)">
+                One Last Thing 💗
+            </button>
+
+        </section>
+
+
+        <!-- PAGE 7: FINAL FEEDBACK -->
+        <section class="page" id="page7">
+
+            <p class="small-title">THE END... OR MAYBE NOT! 😂</p>
+
+            <h1>SOOOO... 🥹</h1>
+
+            <h2>How was your surprise?</h2>
+
+            <h2>Did you enjoy it? ❤️</h2>
+
+            <div class="button-area final-buttons">
+                <button onclick="finalAnswer('I LOVED IT! ❤️')">
+                    I LOVED IT! 😍
+                </button>
+
+                <button onclick="finalAnswer('It was amazing! 🥰')">
+                    IT WAS AMAZING! 🥰
+                </button>
+            </div>
+
+            <h2 id="finalMessage"></h2>
+
+            <p class="small-title">MADE WITH LOVE ❤️</p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
